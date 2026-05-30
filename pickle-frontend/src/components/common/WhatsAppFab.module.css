@@ -1,0 +1,25 @@
+/* src/components/common/WhatsAppFab.module.css */
+.fab {
+  position: fixed; bottom: 24px; right: 24px; z-index: 900;
+  width: 52px; height: 52px; background: #25D366; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,.45);
+  animation: pulse 2.5s ease-in-out infinite;
+  text-decoration: none; transition: .2s;
+}
+.fab:hover { transform: scale(1.1); }
+.fab:hover .tooltip { opacity: 1; transform: translateX(0); }
+.icon { font-size: 1.5rem; }
+.tooltip {
+  position: absolute; right: calc(100% + 10px); top: 50%;
+  transform: translateY(-50%) translateX(8px);
+  background: var(--dark); color: #fff;
+  padding: 6px 12px; border-radius: 8px;
+  font-size: .75rem; font-weight: 600; white-space: nowrap;
+  opacity: 0; transition: all .2s; pointer-events: none;
+  font-family: var(--font-body);
+}
+@keyframes pulse {
+  0%,100% { box-shadow: 0 4px 20px rgba(37,211,102,.45); }
+  50%      { box-shadow: 0 4px 32px rgba(37,211,102,.75); }
+}

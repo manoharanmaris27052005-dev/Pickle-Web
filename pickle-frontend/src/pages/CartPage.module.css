@@ -1,0 +1,36 @@
+/* CartPage.module.css */
+.page { padding: 2rem 0; }
+.title { font-family: var(--font-head); font-weight: 900; font-size: 1.75rem; margin-bottom: 1.5rem; color: var(--dark); }
+.layout { display: grid; grid-template-columns: 1fr 340px; gap: 1.5rem; }
+.itemsCol {}
+.cartBox { background: var(--wht); border-radius: var(--radius-lg); border: 1px solid var(--cream3); overflow: hidden; }
+.cartHdr { padding: 1rem 1.25rem; border-bottom: 1px solid var(--cream3); display: flex; align-items: center; justify-content: space-between; }
+.cartHdrTitle { font-family: var(--font-head); font-weight: 700; font-size: .9rem; }
+.clearBtn { font-size: .75rem; color: var(--red); background: none; border: none; cursor: pointer; font-weight: 600; }
+.cartItem { display: flex; align-items: center; gap: 1rem; padding: 1rem 1.25rem; border-top: 1px solid var(--cream3); }
+.ciImg { width: 54px; height: 54px; background: var(--cream2); border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 2rem; flex-shrink: 0; overflow: hidden; }
+.ciInfo { flex: 1; }
+.ciName { font-weight: 700; font-size: .85rem; color: var(--dark); margin-bottom: 3px; }
+.ciSub { font-size: .72rem; color: var(--muted); }
+.ciQty { display: flex; align-items: center; gap: .35rem; background: var(--cream2); border-radius: 6px; padding: 3px; }
+.qb { width: 25px; height: 25px; border: none; background: var(--wht); border-radius: 4px; font-size: .9rem; cursor: pointer; font-weight: 700; color: var(--red); }
+.qn { font-weight: 700; font-size: .82rem; min-width: 22px; text-align: center; }
+.ciRight { text-align: right; }
+.ciPrice { font-weight: 800; font-size: .9rem; color: var(--red); }
+.delBtn { background: none; border: none; cursor: pointer; font-size: .9rem; margin-top: 4px; opacity: .5; transition: .15s; }
+.delBtn:hover { opacity: 1; }
+.couponRow { padding: .875rem 1.25rem; border-top: 1px solid var(--cream3); display: flex; gap: .75rem; }
+.summaryCol {}
+.summary { background: var(--wht); border-radius: var(--radius-lg); border: 1px solid var(--cream3); padding: 1.25rem; position: sticky; top: 80px; }
+.sumTitle { font-family: var(--font-head); font-weight: 700; font-size: .95rem; color: var(--dark); margin-bottom: 1rem; }
+.sumRow { display: flex; justify-content: space-between; font-size: .82rem; margin-bottom: .45rem; color: var(--txt); }
+.sumGreen { color: var(--grn) !important; }
+.sumDivider { border: none; border-top: 1px solid var(--cream3); margin: .75rem 0; }
+.sumTotal { font-weight: 700; font-size: .9rem; color: var(--dark); }
+.savings { font-size: .72rem; color: var(--grn); font-weight: 600; margin-top: .25rem; }
+.delivEst { background: var(--grnbg); border-radius: 7px; padding: .625rem; margin-top: .875rem; font-size: .75rem; color: var(--grn); font-weight: 600; }
+.secNote { text-align: center; font-size: .65rem; color: var(--muted); margin-top: .5rem; }
+.empty { text-align: center; padding: 4rem 1.5rem; }
+.empty h2 { font-family: var(--font-head); margin-bottom: .5rem; }
+.empty p { color: var(--muted); margin-bottom: 1rem; }
+@media (max-width: 768px) { .layout { grid-template-columns: 1fr; } }

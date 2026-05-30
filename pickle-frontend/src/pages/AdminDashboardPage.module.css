@@ -1,0 +1,42 @@
+/* AdminDashboardPage.module.css */
+.layout { display: grid; grid-template-columns: 200px 1fr; min-height: calc(100vh - 64px); }
+.sidebar { background: var(--dark); padding: 1.1rem 0; }
+.brand { padding: .875rem 1rem 1rem; border-bottom: 1px solid rgba(255,255,255,.07); }
+.brandLabel { font-family: var(--font-head); font-weight: 700; font-size: .82rem; color: var(--yel); }
+.brandSub { font-size: .62rem; color: rgba(255,255,255,.32); margin-top: 2px; }
+.nav { display: flex; flex-direction: column; gap: 1px; margin-top: .75rem; }
+.navItem { display: block; padding: .575rem .875rem; font-size: .78rem; color: rgba(255,255,255,.45); font-family: var(--font-body); text-decoration: none; border: none; background: none; text-align: left; cursor: pointer; width: 100%; transition: .15s; border-left: 3px solid transparent; }
+.navItem:hover, .navActive { background: rgba(212,80,26,.18); color: var(--yel); border-left-color: var(--org); }
+.main { padding: 1.5rem; background: var(--cream); overflow-y: auto; }
+.panelTitle { font-family: var(--font-head); font-weight: 900; font-size: 1.2rem; color: var(--dark); margin-bottom: 1.25rem; }
+.panelHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
+.metricsGrid { display: grid; grid-template-columns: repeat(4,1fr); gap: .875rem; margin-bottom: 1.25rem; }
+.metricCard { background: var(--wht); border-radius: var(--radius-md); padding: 1rem; border: 1px solid var(--cream3); }
+.metricIcon { font-size: 1.4rem; margin-bottom: .4rem; }
+.metricNum { font-family: var(--font-head); font-weight: 900; font-size: 1.3rem; color: var(--dark); }
+.metricLabel { font-size: .68rem; color: var(--muted); margin-top: 3px; }
+.chartsRow { display: grid; grid-template-columns: 1fr 1fr; gap: .875rem; margin-bottom: 1.25rem; }
+.chartCard { background: var(--wht); border-radius: var(--radius-md); border: 1px solid var(--cream3); padding: 1rem; }
+.chartTitle { font-family: var(--font-head); font-weight: 700; font-size: .82rem; color: var(--dark); margin-bottom: .875rem; }
+.barChart { display: flex; align-items: flex-end; gap: 6px; height: 110px; padding-top: 1.5rem; }
+.barWrap { display: flex; flex-direction: column; align-items: center; gap: 4px; flex: 1; }
+.barVal { font-size: .58rem; color: var(--red); font-weight: 700; }
+.bar { border-radius: 3px 3px 0 0; width: 100%; transition: height .5s ease; }
+.barLabel { font-size: .6rem; color: var(--muted); }
+.pieLegend { display: flex; flex-direction: column; gap: .4rem; }
+.pLeg { display: flex; align-items: center; gap: .5rem; font-size: .78rem; color: var(--txt); }
+.quickStats { display: flex; gap: 1.5rem; margin-bottom: 1.25rem; background: var(--wht); border-radius: var(--radius-md); border: 1px solid var(--cream3); padding: .875rem 1rem; }
+.qStat { display: flex; align-items: center; gap: .5rem; font-size: .82rem; }
+.qDot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+.tableWrap { background: var(--wht); border-radius: var(--radius-lg); border: 1px solid var(--cream3); overflow: auto; }
+.table { width: 100%; border-collapse: collapse; font-size: .78rem; }
+.table th { background: var(--cream2); padding: .6rem .875rem; text-align: left; font-size: .65rem; color: var(--muted); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; border-bottom: 1px solid var(--cream3); }
+.table td { padding: .7rem .875rem; border-bottom: 1px solid var(--cream3); vertical-align: middle; }
+.table tr:last-child td { border-bottom: none; }
+.statusBadge { display: inline-block; padding: 2px 9px; border-radius: 10px; font-size: .63rem; font-weight: 700; }
+.statusSelect { padding: 4px 8px; border: 1.5px solid var(--cream3); border-radius: 6px; font-size: .72rem; color: var(--txt); background: var(--cream); outline: none; cursor: pointer; font-family: var(--font-body); }
+.editBtn { background: var(--blubg); color: var(--blu); border: none; border-radius: 5px; padding: 3px 9px; font-size: .65rem; cursor: pointer; font-family: var(--font-body); font-weight: 600; }
+.delBtn  { background: #FFEBEE; color: #C62828; border: none; border-radius: 5px; padding: 3px 9px; font-size: .65rem; cursor: pointer; font-family: var(--font-body); font-weight: 600; }
+.formCard { background: var(--wht); border-radius: var(--radius-lg); border: 1px solid var(--cream3); padding: 1.5rem; margin-bottom: 1.25rem; }
+@media (max-width: 900px) { .metricsGrid { grid-template-columns: repeat(2,1fr); } .chartsRow { grid-template-columns: 1fr; } }
+@media (max-width: 768px) { .layout { grid-template-columns: 1fr; } .sidebar { display: none; } }

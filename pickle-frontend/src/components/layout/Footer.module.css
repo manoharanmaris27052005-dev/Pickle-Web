@@ -1,0 +1,54 @@
+/* src/components/layout/Footer.module.css */
+.footer { background: var(--dark2); color: rgba(255,255,255,.6); }
+.top { padding: 3.5rem 0 2.5rem; }
+.grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 2.5rem; }
+.logo {
+  font-family: var(--font-head); font-weight: 900; font-size: 1.1rem;
+  color: var(--yel); margin-bottom: .75rem;
+}
+.logo span { color: var(--org); }
+.brand p { font-size: .8rem; line-height: 1.75; margin-bottom: 1.25rem; }
+.socials { display: flex; gap: .5rem; }
+.social {
+  width: 34px; height: 34px; background: rgba(255,255,255,.06);
+  border: 1px solid rgba(255,255,255,.1); border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: .9rem; text-decoration: none; transition: .18s;
+}
+.social:hover { background: var(--org); border-color: var(--org); }
+.col h4 {
+  font-family: var(--font-head); font-size: .78rem; color: var(--yel);
+  text-transform: uppercase; letter-spacing: .07em; margin-bottom: .875rem;
+}
+.col ul { list-style: none; display: flex; flex-direction: column; gap: .45rem; }
+.col ul li a {
+  color: rgba(255,255,255,.5); font-size: .8rem; text-decoration: none;
+  transition: .15s; display: block;
+}
+.col ul li a:hover { color: var(--org); padding-left: 4px; }
+
+.trustBar {
+  background: rgba(255,255,255,.03);
+  border-top: 1px solid rgba(255,255,255,.06);
+  border-bottom: 1px solid rgba(255,255,255,.06);
+  padding: 1rem 0;
+}
+.badges { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; }
+.badge { display: flex; align-items: center; gap: .4rem; font-size: .78rem; color: rgba(255,255,255,.55); }
+.badge span { font-size: .9rem; }
+
+.bottom { padding: 1.25rem 0; }
+.bottomInner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
+.bottomInner p { font-size: .72rem; color: rgba(255,255,255,.3); }
+.legal { display: flex; gap: 1.5rem; }
+.legal a { font-size: .72rem; color: rgba(255,255,255,.3); text-decoration: none; transition: .15s; }
+.legal a:hover { color: var(--org); }
+
+@media (max-width: 768px) {
+  .grid { grid-template-columns: 1fr 1fr; }
+  .brand { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .grid { grid-template-columns: 1fr; }
+  .bottomInner { flex-direction: column; text-align: center; }
+}

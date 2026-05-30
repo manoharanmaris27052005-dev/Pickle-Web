@@ -1,0 +1,23 @@
+/* CheckoutPage.module.css */
+.page { padding: 2rem 0; }
+.title { font-family: var(--font-head); font-weight: 900; font-size: 1.75rem; margin-bottom: 1.5rem; color: var(--dark); }
+.layout { display: grid; grid-template-columns: 1fr 320px; gap: 1.5rem; }
+.left {}
+.right {}
+.card { background: var(--wht); border-radius: var(--radius-lg); border: 1px solid var(--cream3); padding: 1.25rem; margin-bottom: 1.25rem; }
+.cardTitle { font-family: var(--font-head); font-weight: 700; font-size: .9rem; color: var(--dark); margin-bottom: 1rem; display: flex; align-items: center; gap: .5rem; }
+.stepDot { width: 22px; height: 22px; background: var(--red); color: #fff; border-radius: 50%; font-size: .65rem; font-weight: 800; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.payOpts { display: flex; flex-direction: column; gap: .5rem; }
+.payOpt { display: flex; align-items: center; gap: .75rem; padding: .875rem; border: 1.5px solid var(--cream3); border-radius: var(--radius-md); cursor: pointer; transition: .15s; }
+.payOpt:hover, .payActive { border-color: var(--org); background: var(--cream); }
+.payIcon { font-size: 1.35rem; }
+.payLabel { font-weight: 600; font-size: .85rem; color: var(--dark); }
+.paySub { font-size: .7rem; color: var(--muted); }
+.summary { background: var(--wht); border-radius: var(--radius-lg); border: 1px solid var(--cream3); padding: 1.25rem; position: sticky; top: 80px; }
+.sumTitle { font-family: var(--font-head); font-weight: 700; font-size: .9rem; color: var(--dark); margin-bottom: .875rem; }
+.sumItem { display: flex; justify-content: space-between; font-size: .78rem; margin-bottom: .35rem; color: var(--muted); }
+.div { border: none; border-top: 1px solid var(--cream3); margin: .625rem 0; }
+.sumRow { display: flex; justify-content: space-between; font-size: .82rem; margin-bottom: .4rem; }
+.sumTotal { font-weight: 700; font-size: .9rem; }
+.secNote { text-align: center; font-size: .65rem; color: var(--muted); margin-top: .5rem; }
+@media (max-width: 768px) { .layout { grid-template-columns: 1fr; } }
