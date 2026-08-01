@@ -41,7 +41,14 @@ public class OrderService {
         User user = userRepository.findByEmail(email)
                 .orElseThrow(() -> new ResourceNotFoundException("User not found"));
 
-        List<Cart> cartItems = cartRepository.findByUserId(user.getId());
+        // List<Cart> cartItems = cartRepository.findByUserId(user.getId());
+        System.out.println("===== ORDER DEBUG =====");
+System.out.println("Email = " + email);
+System.out.println("User ID = " + user.getId());
+
+List<Cart> cartItems = cartRepository.findByUserId(user.getId());
+
+System.out.println("Cart Size = " + cartItems.size());
         if (cartItems.isEmpty()) throw new IllegalStateException("Cart is empty");
 
         // Calculate totals
