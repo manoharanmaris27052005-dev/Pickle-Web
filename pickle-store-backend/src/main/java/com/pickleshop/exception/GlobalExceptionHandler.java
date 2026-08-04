@@ -46,10 +46,24 @@ public class GlobalExceptionHandler {
         return ResponseEntity.badRequest().body(body);
     }
 
+    // @ExceptionHandler(Exception.class)
+    // public ResponseEntity<Map<String, Object>> handleGeneral(Exception e) {
+    //     return buildError(HttpStatus.INTERNAL_SERVER_ERROR, "Something went wrong. Please try again.");
+    // }
+
     @ExceptionHandler(Exception.class)
-    public ResponseEntity<Map<String, Object>> handleGeneral(Exception e) {
-        return buildError(HttpStatus.INTERNAL_SERVER_ERROR, "Something went wrong. Please try again.");
-    }
+public ResponseEntity<Map<String, Object>> handleGeneral(Exception e) {
+
+    e.printStackTrace();
+
+    Map<String, Object> body = new LinkedHashMap<>();
+    body.put("timestamp", LocalDateTime.now());
+    body.put("status", 500);
+    body.put("error", e.getClass().getSimpleName());
+    body.put("message", e.getMessage());
+
+    return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body(body);
+}
 
     private ResponseEntity<Map<String, Object>> buildError(HttpStatus status, String message) {
         Map<String, Object> body = new LinkedHashMap<>();
