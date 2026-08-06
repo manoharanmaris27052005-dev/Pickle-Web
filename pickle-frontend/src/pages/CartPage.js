@@ -56,7 +56,7 @@ export default function CartPage() {
                   <div className={styles.ciImg}>
                     {item.imageUrl
                       ? <img src={item.imageUrl} alt={item.productName} style={{width:'100%',height:'100%',objectFit:'cover',borderRadius:8}} />
-                      : <span style={{fontSize:'2rem'}}>🫙</span>
+                      : <span style={{fontSize:'2rem'}}>🏺</span>
                     }
                   </div>
                   <div className={styles.ciInfo}>

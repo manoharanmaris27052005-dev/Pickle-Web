@@ -52,9 +52,9 @@ export default function Navbar() {
       <div className={styles.inner}>
         {/* Logo */}
         <Link to="/" className={styles.logo}>
-          <span className={styles.logoIcon}>🥒</span>
+          <span className={styles.logoIcon}>🔥</span>
           <span className={styles.logoText}>
-            <span className={styles.logoMain}>Homemade</span>
+            <span className={styles.logoMain}>SORNA</span>
             <span className={styles.logoSub}>Pickle Store</span>
           </span>
         </Link>

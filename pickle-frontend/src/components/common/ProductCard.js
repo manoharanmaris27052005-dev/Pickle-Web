@@ -94,7 +94,7 @@ export default function ProductCard({ product }) {
 
 function getCategoryEmoji(cat) {
   const map = { VEG:'🥭', NON_VEG:'🐟', SPICY:'🌶️', GIFT_PACK:'🎁', ORGANIC:'🌿', CITRUS:'🍋' };
-  return map[cat] || '🫙';
+  return map[cat] || '🏺';
 }
 function formatCategory(cat) {
   const map = { VEG:'Veg Pickle', NON_VEG:'Non-Veg', SPICY:'Spicy', GIFT_PACK:'Gift Pack', ORGANIC:'Organic', CITRUS:'Citrus' };

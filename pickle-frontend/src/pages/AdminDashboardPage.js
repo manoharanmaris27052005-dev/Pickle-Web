@@ -211,7 +211,7 @@ function ProductsPanel() {
                       {p.imageUrl ? (
                         <img src={p.imageUrl} alt="" style={{ width: 36, height: 36, borderRadius: 6, objectFit: 'cover' }} />
                       ) : (
-                        <div style={{ width: 36, height: 36, background: 'var(--cream2)', borderRadius: 6, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>🫙</div>
+                        <div style={{ width: 36, height: 36, background: 'var(--cream2)', borderRadius: 6, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>🏺</div>
                       )}
                       <div>
                         <div style={{ fontWeight: 700, fontSize: '.82rem' }}>{p.name}</div>

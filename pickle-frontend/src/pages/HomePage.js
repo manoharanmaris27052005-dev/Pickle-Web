@@ -43,8 +43,8 @@ export default function HomePage() {
           <div className={styles.heroContent}>
             <div className={styles.heroBadge}>🌶️ Free Delivery Above ₹499</div>
             <h1 className={styles.heroTitle}>
-              Taste of<br />
-              <em>Grandma's</em><br />
+              SORNA<br />
+              <em>PICKLE'S</em><br />
               Kitchen
             </h1>
             <p className={styles.heroDesc}>
@@ -69,7 +69,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className={styles.heroVisual}>
-            <div className={styles.heroJar}>🫙</div>
+            <div className={styles.heroJar}>🏺</div>
             <div className={styles.heroOrbs}>
               <span className={styles.orb1}>🌶️</span>
               <span className={styles.orb2}>🥭</span>
@@ -153,7 +153,7 @@ export default function HomePage() {
         <div className="container">
           <div className={styles.aboutGrid}>
             <div className={styles.aboutVisual}>
-              <div className={styles.aboutEmoji}>🫙</div>
+              <div className={styles.aboutEmoji}>🏺</div>
               <div className={styles.aboutEmoji2}>🌶️</div>
               <div className={styles.aboutEmoji3}>🥭</div>
             </div>

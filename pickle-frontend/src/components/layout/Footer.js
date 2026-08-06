@@ -11,7 +11,7 @@ export default function Footer() {
           <div className={styles.grid}>
             {/* Brand */}
             <div className={styles.brand}>
-              <div className={styles.logo}>🥒 <span>Homemade</span> Pickle Store</div>
+              <div className={styles.logo}>🔥 <span>SORNA</span> Pickle Store</div>
               <p>Bringing the authentic taste of Tamil Nadu kitchens to your doorstep. Made with love, no preservatives, delivered fresh.</p>
               <div className={styles.socials}>
                 <a href="https://facebook.com" target="_blank" rel="noreferrer" className={styles.social}>📘</a>
@@ -76,7 +76,7 @@ export default function Footer() {
       <div className={styles.bottom}>
         <div className="container">
           <div className={styles.bottomInner}>
-            <p>© 2025 Homemade Pickle Store. Made with ❤️ in Tamil Nadu. All rights reserved.</p>
+            <p>© 2000 SORNA Pickle Store. Made with ❤️ in Tamil Nadu. All rights reserved.</p>
             <div className={styles.legal}>
               <Link to="/">Privacy Policy</Link>
               <Link to="/">Terms of Service</Link>

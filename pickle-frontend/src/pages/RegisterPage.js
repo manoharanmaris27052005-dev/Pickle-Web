@@ -50,7 +50,7 @@ export default function RegisterPage() {
             <div key={b} className={styles.benefit}><span className={styles.bDot}/>{b}</div>
           ))}
         </div>
-        <div className={styles.leftDeco}>🫙</div>
+        <div className={styles.leftDeco}>🏺</div>
       </div>
 
       <div className={styles.right}>

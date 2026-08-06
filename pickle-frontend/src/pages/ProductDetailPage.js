@@ -142,5 +142,5 @@ export default function ProductDetailPage() {
 
 function getCategoryEmoji(cat) {
   const m = { VEG:'🥭', NON_VEG:'🐟', SPICY:'🌶️', GIFT_PACK:'🎁', ORGANIC:'🌿', CITRUS:'🍋' };
-  return m[cat] || '🫙';
+  return m[cat] || '🏺';
 }

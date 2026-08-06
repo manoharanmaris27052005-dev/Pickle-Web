@@ -103,7 +103,7 @@ export default function ProductsPage() {
               </div>
             ) : products.length === 0 ? (
               <div className={styles.empty}>
-                <div style={{ fontSize: '4rem', marginBottom: '1rem' }}>🫙</div>
+                <div style={{ fontSize: '4rem', marginBottom: '1rem' }}>🏺</div>
                 <h3>No products found</h3>
                 <p>Try a different category or search term</p>
               </div>

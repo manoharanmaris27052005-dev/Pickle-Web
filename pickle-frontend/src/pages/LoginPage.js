@@ -28,7 +28,7 @@ export default function LoginPage() {
   return (
     <div className={styles.page}>
       <div className={styles.left}>
-        <div className={styles.leftBadge}>🥒 Welcome Back!</div>
+        <div className={styles.leftBadge}>🔥 Welcome Back!</div>
         <h2 className={styles.leftTitle}>Sign In to<br /><em>Your Account</em></h2>
         <p className={styles.leftDesc}>Access your orders, wishlist & exclusive member deals!</p>
         <div className={styles.benefits}>
@@ -36,7 +36,7 @@ export default function LoginPage() {
             <div key={b} className={styles.benefit}><span className={styles.bDot}/>{b}</div>
           ))}
         </div>
-        <div className={styles.leftDeco}>🫙</div>
+        <div className={styles.leftDeco}>🏺</div>
       </div>
 
       <div className={styles.right}>
